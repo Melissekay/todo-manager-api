@@ -1,36 +1,29 @@
-GET http://localhost:3000/tasks
 
-
-###
-GET http://localhost:3000/tasks/5
-
-###
-POST http://localhost:3000/tasks
+//Create a task
+POST http://localhost:3001/tasks
 Content-Type: application/json
 
 {
-  "title": "Selling groceries",
+ 
+  "title": "Learn Prisma",
+  "description": "Understand Prisma ORM and how to use it with Node.js",
   "status": "pending"
+
 }
+### Get all tasks
+GET http://localhost:3001/tasks
 
 
-
-###
-PUT http://localhost:3000/tasks/6
+### Update task status
+PATCH http://localhost:3001/tasks/6b197c456eebe772a350506e
 Content-Type: application/json
 
 {
-  "title": "purchase groceries",
   "status": "completed"
 }
 
-###
-PATCH http://localhost:3000/tasks/3
-Content-Type: application/json
-
 {
-  "status": "DONE"
+  "status": "completed"
 }
-
-###
-DELETE http://localhost:3000/tasks/5
+### Delete a task
+DELETE http://localhost:3001/tasks/6b197c456eebe772a350506e
